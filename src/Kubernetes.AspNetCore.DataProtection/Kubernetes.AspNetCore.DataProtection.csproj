@@ -29,6 +29,7 @@
 
   <ItemGroup>
     <PackageReference Include="KubernetesClient" Version="21.0.41" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
